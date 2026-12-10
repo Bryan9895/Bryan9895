@@ -1,4 +1,4 @@
-# Bryan William
+<h1 align="center">Olá, eu sou Bryan William 👋</h1>
 
 Sou estudante do **curso Técnico em Informática integrado ao Ensino Médio no IFCE Campus Maranguape**. Atuo no **Laboratório de Sistemas e Dados (LSD)** com desenvolvimento web, automação e integração de sistemas. Na iniciação científica **PIBIC Jr.**, trabalho com visão computacional aplicada à detecção de equipamentos de proteção individual.
 
@@ -24,7 +24,30 @@ Desenvolvi com o laboratório um protótipo de chat integrado ao portal que enca
 Projeto acadêmico individual. A primeira versão implementa a interface e um mapa estático com **40 assentos** em HTML e CSS. Os requisitos, o wireframe e o planejamento JavaScript estão no repositório.  
 [Ver código e documentação](https://github.com/Bryan9895/web1)
 
-## Tecnologias
+## Linguagens e ferramentas
+
+<div data-importer="techs" align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=godot" height="40" alt="godot logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=eclipse" height="40" alt="eclipseide logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=docker" height="40" alt="docker logo"  />
+</div>
+
 
 - **Desenvolvimento web:** Python, Flask, HTML, CSS, JavaScript e SQL.
 - **Visão computacional:** OpenCV e YOLO.
@@ -34,3 +57,7 @@ Projeto acadêmico individual. A primeira versão implementa a interface e um ma
 ## Contato
 
 [E-mail institucional](mailto:bryan.william10@aluno.ifce.edu.br) · [Instagram](https://www.instagram.com/bryandevfs)
+
+## Contribuições
+
+<img data-importer="snake" src="https://raw.githubusercontent.com/Bryan9895/Bryan9895/snake-output/snake.svg" alt="Animação da cobra no gráfico de contribuições do GitHub" />
