@@ -1,79 +1,57 @@
-<p align="center">
-  <img src="./.github/assets/perfil-banner.svg" width="100%" alt="Bryan William | Desenvolvimento web e visão computacional | IFCE Campus Maranguape" />
-</p>
+<h1 align="center">Olá 👋, eu sou Bryan William</h1>
 
-<p align="center">
-  <a href="#projetos-em-destaque">Projetos</a> ·
-  <a href="#linguagens-e-ferramentas">Tecnologias</a> ·
-  <a href="#contato">Contato</a>
-</p>
+Sou estudante de **Informática no Instituto Federal do Ceará (IFCE) — Campus Maranguape** e tenho interesse em desenvolvimento de software, Inteligência Artificial e Visão Computacional.
 
-## Sobre mim
+Participo de projetos ligados ao **Laboratório de Sistemas e Dados (LSD)**, onde busco aplicar na prática o que estudo em programação, desenvolvimento web, automação e integração entre software e hardware. Atualmente também desenvolvo um projeto de **Iniciação Científica — PIBIC Jr. 2026**, voltado à detecção automática de Equipamentos de Proteção Individual (EPIs) utilizando Inteligência Artificial e Visão Computacional.
 
-Faço o **Técnico em Informática integrado ao Ensino Médio no IFCE Campus Maranguape**. No Laboratório de Sistemas e Dados (LSD), trabalho com desenvolvimento web, automação e integração de sistemas. Minha pesquisa no **PIBIC Jr.** é sobre detecção de EPIs com visão computacional.
+- 🌱 Atualmente estudando **Python, Inteligência Artificial, Visão Computacional, desenvolvimento web e sistemas embarcados**
+- 🔬 Desenvolvendo projeto de **Iniciação Científica PIBIC Jr. 2026** com **YOLO, OpenCV e Python**
+- 💻 Tenho trabalhado com **Python, Flask, JavaScript, HTML, CSS, Java, MySQL e SQLite**
+- 🧪 Integrante de projetos do **Laboratório de Sistemas e Dados (LSD) — IFCE Campus Maranguape**
+- 📫 Contato: **bryan.william10@aluno.ifce.edu.br**
 
-## Projetos em destaque
+###
 
-### Detector de EPIs · PIBIC Jr.
+###
 
-Protótipo com **Python, OpenCV e YOLO26n** para detectar equipamentos de proteção em fotos e vídeos. A versão **0.1.0** obteve **87,2% de mAP@0,50** em **211 imagens separadas do treino**. A execução no Raspberry Pi ainda não foi validada.
-
-[Ver código, guia e resultados](https://github.com/LabSisData/detector-de-EPIs/tree/prototipo-v0.1.0)
-
-### SIENA · Alimentação escolar
-
-Contribuo para um sistema que reúne cardápios, pedidos, entregas, consumo e relatórios da alimentação escolar. Duas entregas são o cadastro de necessidades alimentares e sugestões de substituição por custo equivalente.
-
-**Flask · MySQL · Docker** · [Documentação pública](https://github.com/LabSisData/documentacao/blob/main/docs/sistemas/SIENA.md)  
-O sistema tem acesso institucional.
-
-### Outros projetos
-
-| Projeto | O que foi entregue | Onde encontrar |
-| :--- | :--- | :--- |
-| **LSD-SITE** | Trabalhei na interface, na navegação e na integração do portal do laboratório, que reúne equipe, catálogo de projetos e área de membros. | [Portal](https://lsd.maranguape.ifce.edu.br/) · [Documentação](https://github.com/LabSisData/documentacao/blob/main/docs/sistemas/LSD-SITE.md) |
-| **LSD IA** | Protótipo de chat do portal conectado a um modelo local no Ollama. O fluxo respondeu a uma pergunta de teste no portal. | [Repositório](https://github.com/LabSisData/LSD-IA) |
-| **Web1** | Projeto acadêmico individual. A primeira versão tem um mapa estático com **40 assentos**, requisitos e wireframe documentados. | [Código e documentação](https://github.com/Bryan9895/web1) |
-
-## Linguagens e ferramentas
-
-<div data-importer="techs" align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="35" alt="javascript logo"  />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="35" alt="css logo"  />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="35" alt="html5 logo"  />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="35" alt="java logo"  />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="35" alt="mysql logo"  />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="35" alt="python logo"  />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=godot" height="35" alt="godot logo"  />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=git" height="35" alt="git logo"  />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=eclipse" height="35" alt="eclipseide logo"  />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=docker" height="35" alt="docker logo"  />
+<div data-importer="socials" align="left">
+  <a href="mailto:bryan.william10@aluno.ifce.edu.br" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
+  </a>
+  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
+  <a href="https://www.instagram.com/bryandevfs" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
+  </a>
 </div>
 
-<p align="center">
-  <strong>Web:</strong> Python, Flask, HTML, CSS e JavaScript<br />
-  <strong>Dados e visão:</strong> SQL, MySQL, SQLite, OpenCV e YOLO<br />
-  <strong>Também uso:</strong> Java, Git, Linux, Docker e Arduino
-</p>
+###
 
-## Contribuições
+<div data-importer="techs" align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=godot" height="40" alt="godot logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=eclipse" height="40" alt="eclipseide logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=docker" height="40" alt="docker logo"  />
+</div>
 
-<p align="center">
-  <img data-importer="snake" src="https://raw.githubusercontent.com/Bryan9895/Bryan9895/snake-output/snake.svg" alt="Animação da cobra no gráfico de contribuições do GitHub" />
-</p>
+###
 
-## Contato
+<br clear="both">
 
-<p align="center">
-  <a href="mailto:bryan.william10@aluno.ifce.edu.br">E-mail institucional</a> ·
-  <a href="https://www.instagram.com/bryandevfs">Instagram</a>
-</p>
+<img data-importer="snake" src="https://raw.githubusercontent.com/Bryan9895/Bryan9895/snake-output/snake.svg" alt="Snake animation" />
+
+###
