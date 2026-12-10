@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="274" viewBox="0 0 1040 274" role="img" aria-labelledby="t d">
+  <title id="t">Bryan William</title>
+  <desc id="d">Desenvolvimento web e visão computacional. IFCE Campus Maranguape, LabSisData e PIBIC Jr.</desc>
+  <defs>
+    <linearGradient id="bg" x2="100%" y2="100%">
+      <stop stop-color="#081427"/><stop offset="1" stop-color="#122f48"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="100%">
+      <stop stop-color="#57e4c2"/><stop offset="1" stop-color="#55a2fb"/>
+    </linearGradient>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M25 0H0V25" fill="none" stroke="#99c5ef" stroke-opacity=".13"/>
+    </pattern>
+    <clipPath id="round"><rect width="1040" height="274" rx="25"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1040" height="274" fill="url(#bg)"/>
+    <path d="M652 0h388v274H505z" fill="url(#grid)"/>
+    <path d="M1040 24H932l-48 48H752l-58 58h-64M1040 158H928l-59 61H765l-55 55M1040 113h-92l-54 54h-93l-24 24h-82"
+      fill="none" stroke="url(#edge)" stroke-width="2" opacity=".52"/>
+    <g fill="#74e8cd">
+      <circle cx="752" cy="72" r="5"/><circle cx="694" cy="130" r="5"/><circle cx="948" cy="113" r="5"/>
+      <circle cx="869" cy="219" r="5"/><circle cx="801" cy="167" r="5"/>
+    </g>
+    <rect x="53" y="46" width="45" height="4" rx="2" fill="#6ee7cb"/>
+    <g font-family="system-ui, sans-serif">
+      <text x="53" y="82" fill="#a5f3e2" font-size="20" font-weight="650" letter-spacing="2.5">IFCE · CAMPUS MARANGUAPE</text>
+      <text x="49" y="151" fill="#f1f7ff" font-size="64" font-weight="750" letter-spacing="-2">Bryan William</text>
+      <text x="53" y="193" fill="#c8e0f6" font-size="27">Desenvolvimento web e visão computacional</text>
+      <text x="53" y="234" fill="#a5f3e2" font-size="20" font-weight="650">LabSisData · Iniciação científica PIBIC Jr.</text>
+    </g>
+  </g>
+</svg>
